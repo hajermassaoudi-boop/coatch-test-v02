@@ -1,0 +1,1 @@
+CREATE POLICY "Anyone can read vat settings" ON public.site_settings FOR SELECT TO anon, authenticated USING (key = 'vat_percentage');

@@ -1,0 +1,1 @@
+ALTER TABLE public.lessons ADD COLUMN preview_video_url text DEFAULT NULL;
